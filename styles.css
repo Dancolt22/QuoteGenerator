@@ -1,0 +1,125 @@
+/* ============================
+   GLOBAL RESET
+============================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ============================
+   PAGE BACKGROUND
+============================ */
+body {
+  font-family: 'Montserrat', sans-serif;
+  min-height: 100vh;
+  background-image: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* ============================
+   MAIN DISPLAY CARD (BIGGER)
+============================ */
+.quote-container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 900px;              /* 🔥 MUCH WIDER */
+  padding: 4.5rem;               /* 🔥 MORE SPACE */
+  border-radius: 28px;
+  text-align: center;
+
+  /* Strong visual presence */
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.35);
+  border: 4px solid #111827;
+}
+
+/* ============================
+   TITLE
+============================ */
+h1 {
+  font-size: 3rem;               /* 🔥 BIGGER */
+  font-weight: 800;
+  margin-bottom: 2.5rem;
+  color: #111827;
+  letter-spacing: -0.5px;
+}
+
+/* ============================
+   QUOTE TEXT
+============================ */
+#quoteText {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;             /* 🔥 MUCH BIGGER */
+  font-weight: 700;
+  line-height: 1.6;
+  color: #1f2937;
+  margin-bottom: 2rem;
+}
+
+/* ============================
+   AUTHOR
+============================ */
+#quoteAuthor {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #374151;
+  margin-bottom: 3rem;
+}
+
+/* ============================
+   BUTTONS
+============================ */
+.buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 1.1rem 2.4rem;        /* 🔥 BIG BUTTONS */
+  border: none;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+#newQuoteBtn {
+  background: #111827;
+  color: #ffffff;
+}
+
+#copyBtn {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+/* ============================
+   RESPONSIVE ADJUSTMENT
+============================ */
+@media (max-width: 768px) {
+  .quote-container {
+    padding: 3rem;
+  }
+
+  h1 {
+    font-size: 2.4rem;
+  }
+
+  #quoteText {
+    font-size: 1.7rem;
+  }
+}
